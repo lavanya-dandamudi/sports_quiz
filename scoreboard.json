@@ -1,0 +1,23 @@
+[
+    {
+        "player": "Alex",
+        "score": 70,
+        "correct_answers": 7,
+        "total_questions": 10,
+        "rank": "Team Captain"
+    },
+    {
+        "player": "John",
+        "score": 90,
+        "correct_answers": 9,
+        "total_questions": 10,
+        "rank": "Hall of Fame"
+    },
+    {
+        "player": "Emma",
+        "score": 40,
+        "correct_answers": 4,
+        "total_questions": 10,
+        "rank": "Rising Player"
+    }
+]
